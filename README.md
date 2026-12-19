@@ -1,3 +1,18 @@
-# OlympicMedalsAndExp
-Impact of Experience and Age on Success in Olympics
-Using a dataset of over 120 years of Olympic history, I find that after 1950 the mean age of medal winners is higher than that of non-medal winners. This relationship is more pronounced in the case of Gold medalists. I hypothesise that Age is a proxy for experience of Olympic Games and show that the probability of getting a medal in the second appearance is higher than that in the first one. This could be due to experience, better handling of pressure and better preparation.
+# Olympic medals: does experience win?
+
+Using more than 120 years of Olympic results, this 2021 analysis finds that after 1950 medal winners are older on average than non-medallists, and the gap is widest for gold medallists. It treats age as a proxy for Olympic experience and shows that having competed at an earlier Games raises the probability of winning a medal.
+
+**Working title:** *Olympic Medals: Matter of Nerves*, Dr Preet Deep Singh, August 2021. Tokyo 2020 (held in 2021) is not in the data.
+
+## Files
+| File | What it is |
+|---|---|
+| `202108008OlyAges.Rmd` / `.pdf` | The paper (R Markdown source and knitted PDF) |
+| `20210807OlyAthletes.R` | Exploratory script: medal flags and mean age by year for medallists and non-medallists |
+| `OlympicMedalsAndExp.Rproj` | RStudio project file |
+
+## Data
+The public Kaggle dataset "120 years of Olympic history: athletes and results" (`athlete_events.csv`). The scripts read it from `~/Downloads/archive/`; change that path to wherever you save it.
+
+## Reproduce
+Install `dplyr`, `readr` and `xtable`, download the dataset, and knit `202108008OlyAges.Rmd`.
